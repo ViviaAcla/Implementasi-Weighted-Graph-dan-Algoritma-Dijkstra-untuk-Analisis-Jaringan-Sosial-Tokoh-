@@ -1,0 +1,22 @@
+NAMA TOKOH,Faksi Jaringan Sosial,WG (Harry potter),WG (Hermione Granger),WG Ron Weasley ,WG (Neville Longbottom),WG (Luna Lovegood),WG (Ginny Weasley),WG Cho Chang,WG Fred Weasley,WG George Weasley,WG Sirius Black,WG Severus Snape,WG Albus Dumbledore,WG Remus Lupin,WG Minerva McGonagall,WG Rubeus Hagrid,WG Dolores Umbridge,WG Cornelius Fudge,WG Lord Voldemort, WG Lucius Malfoy,WG Bellatrix Lestrange,WG Draco Malfoy
+Harry Potter ,Dumbledore's Army,1,79,78,17,15,19,11,14,14,22,19,16,12,9,7,26,8,7,6,5,4
+Hermione Granger,Dumbledore's Army,79,1,76,14,13,15,7,13,13,18,6,8,10,5,5,16,2,1,2,2,1
+Ron Weasley,Dumbledore's Army,78,76,1,15,13,16,6,14,14,19,8,7,11,4,6,15,2,1,3,3,2
+Neville Longbottom,Dumbledore's Army,34,29,31,1,12,11,9,8,8,4,4,3,2,3,2,8,1,0,4,5,2
+Luna Lovegood,Dumbledore's Army,28,19,22,12,1,10,8,7,7,2,1,2,1,2,3,6,0,0,3,3,1
+Ginny Weasley,Dumbledore's Army,25,24,26,11,10,1,8,12,12,14,3,4,8,2,2,7,1,0,3,3,2
+Cho Chang,Dumbledore's Army,18,11,12,9,8,8,1,6,6,1,1,2,0,1,1,6,1,0,0,0,1
+Fred Weasley,Dumbledore's Army,15,14,18,8,7,12,6,1,22,12,2,2,7,1,1,5,0,0,0,0,2
+George Weasley,Dumbledore's Army,15,14,18,8,7,12,6,22,1,12,2,2,7,1,1,5,0,0,0,0,2
+Sirius Black,Order of the Phoenix,22,18,19,0,0,5,0,5,5,1,5,6,14,2,1,1,2,3,4,5,0
+Severus Snape,Order of the Phoenix,19,6,8,2,1,2,2,2,2,5,1,9,4,4,2,7,3,2,1,0,3
+Albus Dumbledore,Order of the Phoenix,16,8,7,2,2,2,2,2,2,6,9,1,5,8,3,5,8,4,2,2,1
+Remus Lupin,Order of the Phoenix,12,10,11,0,0,4,0,4,4,14,4,5,1,2,1,0,1,1,3,4,0
+Minerva McGonagall,Order of the Phoenix,9,5,4,3,2,3,2,3,3,2,4,8,2,1,4,11,3,0,0,0,2
+Rubeus Hagrid,Order of the Phoenix,7,5,6,2,2,2,0,1,1,1,2,3,1,4,1,6,1,0,0,0,1
+Dolores Umbridge,Ministry of Magic,26,16,15,6,6,6,6,4,4,1,7,5,0,11,6,1,4,0,1,0,6
+Cornelius Fudge,Ministry of Magic,8,2,2,1,0,1,1,0,0,2,3,8,1,3,1,4,1,3,4,1,0
+Lord Voldemort,Death Eaters,7,1,1,1,1,1,0,0,0,3,2,4,1,0,0,0,3,1,4,5,0
+Lucius Malfoy,Death Eaters,6,2,3,3,3,3,0,0,0,4,1,2,3,0,0,1,4,4,1,6,1
+Bellatrix Lestrange,Death Eaters,5,2,3,3,3,3,0,0,0,5,0,2,4,0,0,0,1,5,6,1,0
+Draco Malfoy,Death Eaters,4,1,2,5,5,5,5,3,3,0,3,1,0,2,1,6,0,0,1,0,1
